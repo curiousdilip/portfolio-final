@@ -197,6 +197,10 @@ select {
 textarea {
   resize: none;
 }
+span {
+   color: var(--clr-neutral-100);
+}
+
 
 button {
   background-color: transparent;
@@ -413,7 +417,7 @@ h4 {
   opacity: 0;
 }
 
-.nav__availability-status--message[aria-expanded='true'] {
+.nav__availability-status--message[data-expanded='true']  {
   pointer-events: all;
   opacity: 1;
 }
@@ -455,7 +459,7 @@ h4 {
     transform: translateY(-100%);
   }
 
-  .nav__list[aria-expanded='true'] {
+.nav__list[data-expanded='true'] {
     transform: translateY(0);
   }
 }
@@ -1070,6 +1074,8 @@ footer .upper-footer .links .link ul li a {
     color: #fff;
 }
 
+
+
 footer .copyright {
     display: flex;
     justify-content: space-between;
@@ -1092,6 +1098,10 @@ footer .copyright p {
     footer .upper-footer .description {
         width: 100%;
     }
+
+footer .upper-footer .description p{
+padding-bottom: 30px;
+}
 
     footer .upper-footer .description .socials ul {
         display: flex;

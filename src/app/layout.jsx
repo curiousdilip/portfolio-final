@@ -13,12 +13,17 @@ const nunito = Nunito({
 export const metadata = {
   title: "Dilip Kumar Maurya",
   description: "Web Developer in Delhi. India",
+   languages: {
+      "en-IN": "https://www.dilipmaurya.in/",
+      "hi-IN": "https://www.dilipmaurya.in/",
+      "x-default": "https://www.dilipmaurya.in/", // Fallback for unmatched languages
+    },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${nunito.variable}`}  data-scroll-behavior="smooth">
-      <body>
+      <body suppressHydrationWarning>
         <Header/>
         
         {children}

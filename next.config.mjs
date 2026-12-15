@@ -7,11 +7,12 @@ const nextConfig = {
     agentUpgrade: false,
     agentFeedback: false,
   },
+   productionBrowserSourceMaps: true,
   images: {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'cdn.cosmicjs.com',
+       hostname: '**.cosmicjs.com',
         port: '',
         pathname: '/**',
       },

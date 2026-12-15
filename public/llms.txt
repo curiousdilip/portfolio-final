@@ -2,175 +2,55 @@
 
 > Dilip Kumar is a professional web developer based in Delhi, India, helping businesses, NGOs, startups, ministries, educational institutions, and organizations build modern, responsive, SEO-friendly websites and custom web applications.
 
-## About Dilip Kumar
+Dilip Kumar specializes in WordPress, Elementor, React, Next.js, and custom website development. His approach focuses on clean code, mobile-first responsive design, Core Web Vitals performance, security, accessibility, and user experience, backed by transparent communication, timely project delivery, and ongoing support.
 
-Dilip Kumar is a web developer specializing in WordPress, Elementor, React, Next.js, and custom website development.
+## Core Pages
 
-He helps organizations establish a strong online presence through professional website design, development, performance optimization, and ongoing technical support.
-
-His development approach focuses on clean code, responsive design, performance, security, accessibility, and user experience.
-
-Location: Delhi, India
-
-Website: https://www.dilipmaurya.in
-
-## Professional Services
-
-### Website Design and Development
-- Business websites
-- NGO and organization websites
-- Landing pages
-- Portfolio websites
-- Corporate websites
-- Membership websites
-
-### WordPress Development
-- WordPress website development
-- Elementor development
-- Custom theme customization
-- Plugin integration
-- Website migration
-- WooCommerce setup
-
-### Website Redesign and Optimization
-- UI/UX improvements
-- Mobile optimization
-- Core Web Vitals optimization
-- Accessibility improvements
-- Conversion-focused redesign
-- Website speed optimization
-
-### Website Maintenance and Support
-- Security updates
-- Bug fixes
-- Backup management
-- Performance monitoring
-- Content updates
-- Feature enhancements
-
-### Custom Web Applications
-- React applications
-- Next.js websites
-- Admin dashboards
-- API integrations
-- CRM solutions
-- Internal business tools
-
-## Technology Stack
-
-### Frontend
-- HTML5
-- CSS3
-- JavaScript
-- React
-- Next.js
-
-### CMS
-- WordPress
-- Elementor
-- WooCommerce
-
-### Backend
-- PHP
-- Laravel
-- Node.js
-
-### Database
-- MySQL
-- PostgreSQL
-- MongoDB
-
-### Hosting and Deployment
-- AWS
-- DigitalOcean
-- cPanel
-- Cloudflare
-- hPanel
-
-### Analytics and SEO
-- Google Analytics
-- Microsoft Clarity
-- Google Search Console
-
-## Industries Served
-
-- Small and medium-sized businesses
-- Startups
-- NGOs and nonprofit organizations
-- Ministries and religious organizations
-- Educational institutions
-- Corporate organizations
-- Service-based businesses
-
-## Development Process
-
-1. Discovery and project planning
-2. Design and wireframing
-3. Website development
-4. Testing and optimization
-5. Deployment and launch
-6. Ongoing maintenance and support
-
-## Why Work With Dilip Kumar?
-
-- Clean and maintainable code
-- Mobile-first responsive development
-- Performance-focused websites
-- Security-conscious development
-- SEO-friendly website architecture
-- Transparent communication
-- Timely project delivery
-- Ongoing website support
-
-## Client Testimonials
-
-### Michael Sam – Founder, Shalom Packers and Movers
-Positive feedback regarding landing page development, quality, and timely delivery.
-
-### Tosh Kothari – Project Lead, Arna Jharna Museum
-Positive feedback regarding technical knowledge, problem-solving, passion, and professional collaboration.
-
-### K A Jayakumar – COO, Discipleship Centre
-Positive feedback regarding professional web development services and timely task delivery.
+- [Home](https://dilipmaurya.in): Overview of Dilip Kumar's web development services in Delhi, current availability status, and full technology stack.
+- [About](https://dilipmaurya.in): Background, 6-step development process, core strengths, and client testimonials.
+- [Portfolio](https://dilipmaurya.in): Complete showcase of website development projects, UI/UX designs, and client case studies.
+- [Contact](https://dilipmaurya.in): Request a free initial consultation, share project requirements, budget, and timeline for an estimate, or inquire about maintenance.
 
 ## Portfolio and Case Studies
 
-Explore completed website development projects and client case studies:
+- [MPAA Academy](https://dilipmaurya.in): Website development case study for an independent Higher and Further Education Academy for the Performing Arts built with WordPress, WooCommerce, PHP, HTML, CSS, and JS.
+- [NLP Minerals](https://dilipmaurya.in): Corporate website case study for an ISO 9001:2015 certified industrial minerals miner, manufacturer, and exporter built with WordPress, PHP, and JS.
+- [Rajiv Solanki](https://dilipmaurya.in): Portfolio website built for an award-winning Indian commercial photographer and documentary filmmaker.
+- [Shalom Packers & Movers](https://dilipmaurya.in): High-converting landing page and business website built for a relocation and moving company.
+- [Discipleship Centre](https://dilipmaurya.in): Nonprofit organization website built for a registered NGO focused on sustainable development.
+- [Sidharth.design](https://dilipmaurya.in): Custom portfolio website built for an independent brand designer.
+- [Let's Learn Music](https://dilipmaurya.in): Online music education platform built for instructor Ramen Paul offering instrument and vocal classes.
+- [Reinwave Systems](https://dilipmaurya.in): Corporate engineering and technology website built for a multidisciplinary team of engineers.
 
-https://www.dilipmaurya.in/portfolio
+## Professional Services
 
-Individual project pages:
+- [Website Design and Development](https://dilipmaurya.in): Custom business websites, NGO and organization portals, high-converting landing pages, portfolio websites, corporate sites, and membership platforms.
+- [WordPress Development](https://dilipmaurya.in): End-to-end WordPress website builds, Elementor development, custom theme customization, plugin integration, website migration, and WooCommerce e-commerce setup.
+- [Custom Web Applications](https://dilipmaurya.in): Full-stack React applications, Next.js websites, custom admin dashboards, third-party API integrations, CRM solutions, and internal business tools.
+- [Website Redesign and Optimization](https://dilipmaurya.in): UI/UX improvements, mobile-first optimization, Core Web Vitals and speed optimization, accessibility improvements, and conversion-focused redesigns.
+- [Website Maintenance and Support](https://dilipmaurya.in): Ongoing security updates, bug fixes, backup management, performance monitoring, content updates, and feature enhancements.
 
-https://www.dilipmaurya.in/portfolio/mpaa-academy
-https://www.dilipmaurya.in/portfolio/nlp-minerals
+## Technology Stack
 
-## Contact and Hiring
+- [Frontend Technologies](https://dilipmaurya.in): HTML5, CSS3, JavaScript, React, and Next.js for fast, responsive interfaces.
+- [CMS and E-Commerce](https://dilipmaurya.in): WordPress, Elementor, and WooCommerce for scalable content and store management.
+- [Backend and Databases](https://dilipmaurya.in): PHP, Laravel, and Node.js paired with MySQL, PostgreSQL, and MongoDB databases.
+- [Hosting, Deployment, and Analytics](https://dilipmaurya.in): Deployment and infrastructure on AWS, DigitalOcean, Cloudflare, cPanel, and hPanel, integrated with Google Analytics, Microsoft Clarity, and Google Search Console.
 
-Dilip Kumar is available for website development projects, website redesigns, WordPress development, custom web applications, and ongoing website maintenance.
+## Industries Served and Process
 
-Website: https://www.dilipmaurya.in
-Contact: https://www.dilipmaurya.in/contact
+- [Industries Served](https://dilipmaurya.in): Small and medium-sized businesses (SMBs), startups, NGOs and nonprofits, ministries and religious organizations, educational institutions, corporate organizations, and service-based businesses.
+- [6-Step Development Process](https://dilipmaurya.in): Structured delivery covering (1) Discovery and project planning, (2) Design and wireframing, (3) Website development, (4) Testing and optimization, (5) Deployment and launch, and (6) Ongoing maintenance and support.
 
-Free initial consultation is available.
+## Client Testimonials
 
-Clients can share their project requirements, goals, budget, and timeline to receive an initial project estimate.
+- [Michael Sam – Founder, Shalom Packers and Movers](https://dilipmaurya.in): Praised Dilip Kumar for landing page development quality and timely project delivery.
+- [Tosh Kothari – Project Lead, Arna Jharna Museum](https://dilipmaurya.in): Highlighted strong technical knowledge, problem-solving skills, passion, and professional collaboration.
+- [K A Jayakumar – COO, Discipleship Centre](https://dilipmaurya.in): Commended professional web development services and reliable, on-time task delivery.
 
 ## Frequently Asked Questions
 
-### Who is Dilip Kumar?
-Dilip Kumar is a web developer based in Delhi, India, specializing in WordPress, Elementor, React, Next.js, and custom website development.
-
-### What services does Dilip Kumar offer?
-He offers business website development, WordPress development, Elementor development, custom web applications, website redesign, SEO-friendly development, and website maintenance.
-
-### Does Dilip Kumar build WordPress websites?
-Yes. He specializes in WordPress development, Elementor, theme customization, plugin integration, and WooCommerce.
-
-### Does Dilip Kumar develop Next.js websites?
-Yes. He builds modern web applications and websites using React and Next.js.
-
-### Does Dilip Kumar work with NGOs and startups?
-Yes. He works with businesses, NGOs, startups, educational institutions, ministries, and other organizations.
-
-### How can I hire Dilip Kumar?
-Visit https://www.dilipmaurya.in/contact to discuss your project and request an initial consultation.
+- [Who is Dilip Kumar and what services does he offer?](https://dilipmaurya.in): Dilip Kumar is a Delhi-based web developer offering business website development, WordPress and Elementor builds, custom React/Next.js web applications, website redesigns, SEO-friendly architecture, and ongoing maintenance.
+- [Does Dilip Kumar build WordPress and Next.js websites?](https://dilipmaurya.in): Yes, he builds both custom WordPress/Elementor/WooCommerce sites and modern full-stack web applications using React and Next.js.
+- [Does Dilip Kumar work with NGOs, startups, and institutions?](https://dilipmaurya.in): Yes, he regularly collaborates with startups, SMEs, NGOs, educational institutions, ministries, and service businesses.
+- [How can I hire Dilip Kumar for a project?](https://dilipmaurya.in): Visit the contact page to book a free initial consultation and share your project requirements, goals, budget, and timeline for an estimate.
